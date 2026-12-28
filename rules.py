@@ -6,10 +6,10 @@ from board import AI, HUMAN, Board
 
 # 4 hướng kiểm tra hàng liên tiếp: ngang, dọc, chéo chính, chéo phụ
 DIRECTIONS: tuple[tuple[int, int], ...] = (
-    (0, 1),   # Ngang
-    (1, 0),   # Dọc
-    (1, 1),   # Chéo chính (\)
-    (1, -1),  # Chéo phụ (/)
+    (0, 1),   # sang phải
+    (1, 0),   # xuống dưới
+    (1, 1),   # xuống phải
+    (1, -1),  # xuống trái
 )
 
 
